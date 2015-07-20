@@ -50,7 +50,7 @@ Katselmoitavat ovat näkyvissä labtoolissa deadlinea edeltävän viikon sunnunt
 |Viikko| Ma | Ti | Ke | To | Pe | La | Su |
 | ------ | ------ | ------- | ----------- | ------- | --------- | -------- | --------- |
 | 31 | aloitus 16-18 | ohjaus 14-18 | - | ohjaus 14-16 | - | - | **palautus 1** :exclamation: **palautus 2** :exclamation: |
-| 32 | - | ohjaus 16-18 | - | ohjaus 14-16 | - | <a href="http://advancedkittenry.github.io/aikataulu/koodikatselmointi.html">katselmointi</a> | **palautus 3** :exclamation: |
+| 32 | - | ohjaus 16-18 |  <a href="http://advancedkittenry.github.io/aikataulu/koodikatselmointi.html">katselmointi</a>  | ohjaus 14-16 | - | - | **palautus 3** :exclamation: |
 | 33 | - | ohjaus 16-18  | - |  ohjaus 14-16 | - | - | **palautus 4** :exclamation: |
 | 34 | - | ohjaus 16-18 | <a href="http://advancedkittenry.github.io/aikataulu/koodikatselmointi.html">katselmointi</a> | ohjaus 14-16 | - | - | **palautus 5** :exclamation: |
 | 35 | - | <a href="http://advancedkittenry.github.io/aikataulu/demo.html">demo</a> 16-18 B221  | - |  <a href="http://advancedkittenry.github.io/aikataulu/demo.html">demo</a> 14-16 B221 | - | - | <a href="http://advancedkittenry.github.io/aikataulu/palautus.html">lopullinen palautus</a>  |
