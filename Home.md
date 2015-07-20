@@ -1,10 +1,12 @@
 # Tietokantasovellus
 
+**Huomio! Koska jakso kuusi kestää vain viisi kalenteriviikkoa niin ensimmäisellä viikolla suoritetaan palautukset 1 ja 2!**
+
 Tietokantasovellus on tietojenkäsittelytieteen aineopintojen harjoitustyökurssi, jossa harjoitellaan tietokantaohjelmointia käytännössä ja opitaan samalla web-sovellusohjelmoinnin perusteet.
 
 Kurssin tarkoituksena on tuottaa toimiva, käytettävä, siististi koodattu ja hyvällä arkkitehtuurilla rakennettu web-sovellus, joka käyttää hyväkseen työssä suunniteltua tietokantaa.
 
-Harjoitustyön ohjausta varten opiskelijan pitää ilmoittautua ohjausryhmään. Ohjausryhmille on ilmoitettu ajat, jotka antavat suuntaviivoja siitä milloin (paja)ohjausta on saatavissa. Ohjaus on kuitenkin henkilökohtaista joko pajaohjausta tai henkilökohtaisessa erikseen sovitussa ohjauspalaverissa tapahtuvaa.  Erikseen sovitu ajat voivat olla ilmoitettujen ryhmäaikojen ulkopuolella.
+Pajaohjausta on saatavilla alempana ilmoitetun aikataulun mukaisesti. Ohjaus on henkilökohtaista joko pajaohjausta tai henkilökohtaisessa erikseen sovitussa ohjauspalaverissa tapahtuvaa. Erikseen sovitut ajat voivat olla ilmoitettujen ryhmäaikojen ulkopuolella.
 
 Opiskelija voi ilmoittautua uutena opiskelijana kurssille vain yhteen kertaan. Kurssin keskeyttänyt opiskelija joutuu myöhemmin hakemaan suoritusmahdollisuutta ilmoittautumalla keskeyttäjien jonoon.
 
@@ -24,7 +26,7 @@ Kiinnostaako muut toteutusalustat? Puhu ohjaajan kanssa, sopiiko suunnittelemasi
 
 ## Palautukset
 
-Kurssilla on käytössä viikkoaikataulu ja viikottaiset palautukset, joiden vaatimukset käyvät ilmi valitsemassasi kurssimateriaalissa. Viikottaisten palautusten deadline on aina kunkin viikon sunnuntaina klo 23:00. Määräajassa tapahtunut palautus tuottaa 3 pistettä, myöhästyneestä palautuksesta ei saa pisteitä ilman hyvää syytä. Jos palautus lykkäytyy, ota yhteyttä ohjaajaan. 
+Kurssilla on käytössä viikkoaikataulu ja viikottaiset palautukset, joiden vaatimukset käyvät ilmi valitsemassasi kurssimateriaalissa. Viikottaisten palautusten deadline on aina kunkin viikon sunnuntaina klo 23:59. Määräajassa tapahtunut palautus tuottaa 3 pistettä, myöhästyneestä palautuksesta ei saa pisteitä ilman hyvää syytä. Jos palautus lykkäytyy, ota yhteyttä ohjaajaan. 
 
 Ensimmäisellä viikolla palautukset suoritetaan rekisteröitymällä Labtool-sivustolle ja seuraavina viikkoina git-versionhallinnan ja GitHubin kautta.
 
@@ -34,12 +36,12 @@ Jokaisella viikolla sovelluksen kannalta olennaisimmat tiedot ja linkit kootaan 
 
 ## Koodikatselmoinnit
 
-Kurssilla järjestetään kaksi vapaaehtoista koodikatselmointia, joissa opiskelijat lukevat toistensa koodia ja antavat siitä rakentavaa palautetta. Koodikatselmointeja on yhteensä kaksi, viikolla 3 ja viikolla 5, joista molemmista voi saada kaksi lisäpistettä. Lue lisää koodikatselmoinneista <a href="http://advancedkittenry.github.io/aikataulu/koodikatselmointi.html">täältä</a>.
+Kurssilla järjestetään kaksi vapaaehtoista koodikatselmointia, joissa opiskelijat lukevat toistensa koodia ja antavat siitä rakentavaa palautetta. Koodikatselmointeja on yhteensä kaksi, viikolla 2 ja viikolla 4, joista molemmista voi saada kaksi lisäpistettä. Lue lisää koodikatselmoinneista <a href="http://advancedkittenry.github.io/aikataulu/koodikatselmointi.html">täältä</a>.
 
 ### Koodikatselmointien aikataulu
 
-* Viikolla 3 koodikatselmoinnin deadline on lauantaina 8.8 klo 23:00
-* Viikolla 5 koodikatselmoinnin deadline on keskiviikkona 19.8 klo 23:00
+* Viikolla 2 koodikatselmoinnin deadline on lauantaina 8.8 klo 23:59
+* Viikolla 4 koodikatselmoinnin deadline on keskiviikkona 19.8 klo 23:59
 
 Katselmoitavat ovat näkyvissä labtoolissa deadlinea edeltävän viikon sunnuntaina. 
 
@@ -53,9 +55,10 @@ Viikko | Ma | Ti | Ke | To | Pe | La | Su |
 |34 | - | ohjaus 16-18 | <a href="http://advancedkittenry.github.io/aikataulu/koodikatselmointi.html">katselmointi</a> | ohjaus 14-16 | - | - | **palautus 5** :exclamation: |
 |35 | - | <a href="http://advancedkittenry.github.io/aikataulu/demo.html">demo</a> 16-18 B221  | - |  <a href="http://advancedkittenry.github.io/aikataulu/demo.html">demo</a> 14-16 B221 | - | - | <a href="http://advancedkittenry.github.io/aikataulu/palautus.html">lopullinen palautus</a>  |
 
-Ohjaus pidetään luokassa B221 ja viikottaisten palautusten deadline on joka viikon sunnuntaina klo 23. Demon ajankohta on 25.8. 16-18 ja 27.8. 14-16.
+Ohjaus pidetään luokassa B221 ja viikottaisten palautusten deadline on joka viikon sunnuntaina klo 23:59.
+Lopullisen palautuksen deadline on sunnuntaina 30.8. 23:59 ja arvostelun pyrin saamaan valmiiksi viimeistään 3.9.
 
-## Ajankohtaista
+## Demo
 
 * **<a href="http://advancedkittenry.github.io/aikataulu/demo.html">Loppudemot</a>** pidetään tiistaina 25.8 16-18 luokassa B221 ja torstaina 27.8 14-16 luokassa B221. Valitse itsellesi sopivin aika (tule siis jompaan kumpaan demotilaisuuteen) ja tule esittelemään sovelluksesi muille.
 * Aloitusluento pidetään ma 27.7. klo 16-18 luokassa B221.
