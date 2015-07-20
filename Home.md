@@ -47,8 +47,8 @@ Katselmoitavat ovat näkyvissä labtoolissa deadlinea edeltävän viikon sunnunt
 
 # Viikkoaikataulu
 
-| Viikko | Ma | Ti | Ke | To | Pe | La | Su |
-| ------ | --------- | ------- | ----------- | ------- | --------- | -------- | --------- |
+|Viikko| Ma | Ti | Ke | To | Pe | La | Su |
+| ------ | ------ | ------- | ----------- | ------- | --------- | -------- | --------- |
 | 31 | aloitus 16-18 | ohjaus 14-18 | - | ohjaus 14-16 | - | - | **palautus 1** :exclamation: **palautus 2** :exclamation: |
 | 32 | - | ohjaus 16-18 | - | ohjaus 14-16 | - | <a href="http://advancedkittenry.github.io/aikataulu/koodikatselmointi.html">katselmointi</a> | **palautus 3** :exclamation: |
 | 33 | - | ohjaus 16-18  | - |  ohjaus 14-16 | - | - | **palautus 4** :exclamation: |
