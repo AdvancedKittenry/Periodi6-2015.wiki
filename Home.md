@@ -14,7 +14,7 @@ Kurssi päättyy pakolliseen <a href="http://advancedkittenry.github.io/aikataul
 
 **Kurssi alkaa pakollisella aloitusluennolla ma 27.7. klo 16-18 luokassa B221.**
 
-:point_right: **<a href="https://docs.google.com/presentation/d/1bTKJ_oYqI0KgV2g4l-KQNqs0BrMMhPtkbLmDYbfY6FA/edit?usp=sharing">Aloitusluennon kalvot</a>**
+:point_right: **<a href="https://docs.google.com/presentation/d/1pAxqClGSmSlz3jRzqkrbzB0dFCokd8UwWaTLyYvfcl0/edit?usp=sharing">Aloitusluennon kalvot</a>**
 
 ## Kurssimateriaalit
 
